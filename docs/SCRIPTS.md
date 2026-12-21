@@ -471,10 +471,10 @@ $.init(Task, 'ENV_VAR_NAME')
 
 ## 更多信息
 
-- GitHub: https://github.com/astralwaveorg/autopilot
+- GitHub: https://github.com/barogram/autopilot
 - 使用文档: [USAGE.md](./USAGE.md)
 - 开发指南: [DEVELOPMENT.md](./DEVELOPMENT.md)
-- 问题反馈: https://github.com/astralwaveorg/autopilot/issues
+- 问题反馈: https://github.com/barogram/autopilot/issues
 
 ## 许可证
 

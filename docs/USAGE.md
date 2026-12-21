@@ -17,7 +17,7 @@
 在青龙面板中执行以下命令：
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/astralwaveorg/autopilot/main/install.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/barogram/autopilot/main/install.sh)"
 ```
 
 或者手动添加订阅：
@@ -27,7 +27,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/astralwaveorg/autopilot/
 3. 填写以下信息：
    - 名称：AutoPilot
    - 类型：公开仓库
-   - 链接：`https://github.com/astralwaveorg/autopilot.git`
+   - 链接：`https://github.com/barogram/autopilot.git`
    - 定时规则：`0 0 * * *`
    - 白名单：`scripts`
    - 黑名单：留空
@@ -345,7 +345,7 @@ grep "脚本名称" /ql/log/*.log
 **方式二：手动更新**
 
 ```bash
-ql repo https://github.com/astralwaveorg/autopilot.git "scripts" "" "" "main"
+ql repo https://github.com/barogram/autopilot.git "scripts" "" "" "main"
 ```
 
 ### 6. 如何备份配置？
@@ -608,9 +608,9 @@ npm run format
 
 ## 更多信息
 
-- GitHub: https://github.com/astralwaveorg/autopilot
-- 文档: https://github.com/astralwaveorg/autopilot/blob/main/README.md
-- 问题反馈: https://github.com/astralwaveorg/autopilot/issues
+- GitHub: https://github.com/barogram/autopilot
+- 文档: https://github.com/barogram/autopilot/blob/main/README.md
+- 问题反馈: https://github.com/barogram/autopilot/issues
 
 ## 许可证
 

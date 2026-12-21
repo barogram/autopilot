@@ -14,11 +14,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/astralwaveorg/autopilot.git"
+    "url": "https://github.com/barogram/autopilot.git"
   },
-  "homepage": "https://github.com/astralwaveorg/autopilot#readme",
+  "homepage": "https://github.com/barogram/autopilot#readme",
   "bugs": {
-    "url": "https://github.com/astralwaveorg/autopilot/issues"
+    "url": "https://github.com/barogram/autopilot/issues"
   },
   "scripts": {
     "test": "jest",

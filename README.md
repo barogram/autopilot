@@ -3,8 +3,8 @@
 > 简洁、强大的青龙面板脚本库，让自动化成为您的自动驾驶仪。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/astralwaveorg/autopilot)
-[![Author](https://img.shields.io/badge/author-Astral-green.svg)](https://github.com/astralwaveorg)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/barogram/autopilot)
+[![Author](https://img.shields.io/badge/author-Astral-green.svg)](https://github.com/barogram)
 
 ## 特性
 
@@ -66,7 +66,7 @@ autopilot/
 在青龙面板中执行：
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/astralwaveorg/autopilot/main/install.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/barogram/autopilot/main/install.sh)"
 ```
 
 ### 方式二：手动添加仓库
@@ -74,7 +74,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/astralwaveorg/autopilot/
 在青龙面板"订阅管理"中添加：
 
 ```bash
-ql repo https://github.com/astralwaveorg/autopilot.git "scripts" "" "" "main"
+ql repo https://github.com/barogram/autopilot.git "scripts" "" "" "main"
 ```
 
 ## 配置说明
@@ -232,7 +232,7 @@ npm test -- --grep "test-name"
 
 ## 作者
 
-**Astral** - [GitHub](https://github.com/astralwaveorg)
+**Astral** - [GitHub](https://github.com/barogram)
 
 ## 致谢
 
@@ -244,7 +244,7 @@ npm test -- --grep "test-name"
 
 ## 联系方式
 
-- 提交 Issue: [GitHub Issues](https://github.com/astralwaveorg/autopilot/issues)
+- 提交 Issue: [GitHub Issues](https://github.com/barogram/autopilot/issues)
 
 ---
 

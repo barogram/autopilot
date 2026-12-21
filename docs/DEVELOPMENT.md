@@ -132,7 +132,7 @@ await ql.addEnv('name', 'value', 'remarks');
 
 ```bash
 # 克隆仓库
-git clone https://github.com/astralwaveorg/autopilot.git
+git clone https://github.com/barogram/autopilot.git
 cd autopilot
 
 # 安装 Node.js 依赖
@@ -610,9 +610,9 @@ git push origin v1.0.0
 
 ## 更多信息
 
-- 项目主页：https://github.com/astralwaveorg/autopilot
+- 项目主页：https://github.com/barogram/autopilot
 - 使用文档：[USAGE.md](./USAGE.md)
-- 问题反馈：https://github.com/astralwaveorg/autopilot/issues
+- 问题反馈：https://github.com/barogram/autopilot/issues
 
 ## 许可证
 

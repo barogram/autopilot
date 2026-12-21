@@ -1,7 +1,7 @@
 {
   "name": "autopilot",
   "author": "Astral",
-  "repo": "https://github.com/astralwaveorg/autopilot",
+  "repo": "https://github.com/barogram/autopilot",
   "version": "1.0.0",
   "description": "简洁、强大的青龙面板脚本库 - 让自动化成为自动驾驶仪",
   "type": "scripts",

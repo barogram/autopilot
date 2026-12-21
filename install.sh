@@ -20,7 +20,7 @@ fi
 
 # 拉取仓库
 echo "拉取脚本仓库..."
-ql repo https://github.com/astralwaveorg/autopilot.git "scripts" "" "" "main"
+ql repo https://github.com/barogram/autopilot.git "scripts" "" "" "main"
 
 echo "AutoPilot 安装完成！"
 echo "========================================"
@@ -38,7 +38,7 @@ echo "- 通知策略可通过环境变量 NOTIFY_TYPE 控制（0-禁用, 1-仅�
 echo "- 详细使用文档请查看 README.md"
 echo ""
 echo "📚 更多信息："
-echo "- GitHub: https://github.com/astralwaveorg/autopilot"
-echo "- 文档: https://github.com/astralwaveorg/autopilot/blob/main/README.md"
+echo "- GitHub: https://github.com/barogram/autopilot"
+echo "- 文档: https://github.com/barogram/autopilot/blob/main/README.md"
 echo ""
 echo "🎉 享受自动化带来的便利吧！"
